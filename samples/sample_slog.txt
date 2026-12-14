@@ -1,0 +1,8 @@
+2026-12-13 08:00:01.101 INFO [init] QNX System Boot Sequence Started
+2026-12-13 08:00:01.105 DEBUG [init] Loading kernel modules
+2026-12-13 08:00:02.200 WARN [netmgr] Network interface eth0 link flapping detected
+2026-12-13 08:00:02.201 INFO [netmgr] Retrying link initialization
+2026-12-13 08:00:05.500 ERROR [app_server] Failed to allocate memory for buffer
+2026-12-13 08:00:05.501 CRITICAL [app_server] fatal signal: SIGSEGV
+2026-12-13 08:00:05.502 INFO [init] Process app_server exited with status 139
+2026-12-13 08:00:06.000 DEBUG [init] Core dumped to /tmp/core.301
